@@ -288,3 +288,15 @@ The check runs outside the game and contacts nothing. Look for `ALL PASSED` at t
 
 - **Inventory Plus:** Jaidendude
 - **Sync tab and exit screen details:** adapted from **SyncMonitor** and **SyncDetails** by **Josey**. All credit for those ideas goes to Josey.
+
+---
+
+## Licence
+
+Released under the [GNU General Public License v3.0](LICENSE), with a [credit rule](NOTICE.md). In short:
+
+- You can use, change and share this mod.
+- If you share it or your own version of it, the source code must be available under the same licence. It can't be made closed source.
+- You must keep the credit to Jaidendude and Josey, as the credit rule says.
+
+It comes with no warranty. The source is at https://github.com/Jaidendude/InventoryPlus.

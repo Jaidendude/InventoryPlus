@@ -8,6 +8,7 @@
     <Version>1.0.0-rc.2</Version>
     <DebugType>none</DebugType>
     <Deterministic>true</Deterministic>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
     <PathMap>$(MSBuildProjectDirectory)=/src</PathMap>
   </PropertyGroup>
   <ItemDefinitionGroup>

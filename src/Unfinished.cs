@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-only. Additional term (keep the credit): see NOTICE.md. https://github.com/Jaidendude/InventoryPlus
 using System.Text.Json;
 using Rec = FrooxEngine.Store.Record;
 

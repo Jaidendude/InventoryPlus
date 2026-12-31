@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-only. Additional term (keep the credit): see NOTICE.md. https://github.com/Jaidendude/InventoryPlus
 // Adapted from SyncMonitor 1.0.0 and SyncDetails 1.0.0 by Josey.
 using System.Text;
 using System.Text.RegularExpressions;

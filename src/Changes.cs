@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-only. Additional term (keep the credit): see NOTICE.md. https://github.com/Jaidendude/InventoryPlus
 using System.Collections.Concurrent;
 using System.Net;
 using System.Text.Json;
