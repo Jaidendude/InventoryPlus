@@ -2,6 +2,10 @@
 
 # Inventory Plus
 
+![The Inventory Plus screen: folder list on the left, folders and items as tiles on the right](docs/overview.png)
+
+*The folders and items in this picture are made up.*
+
 **Release candidate, version 1.0.0-rc.2.** This is a test version. Please read [the warning](#please-read-this-first) before you use it.
 
 Inventory Plus is a mod for Resonite that adds a new inventory screen to your dash. You can drag items and folders where you want them, move and rename whole folders, search everything, open two folders side by side and undo a move. It also adds a Sync tab that shows what is being uploaded, and an exit screen that tells you what Resonite is still saving. The old inventory stays where it is, so you can use both. Only you see the new screen. Nobody else in a session needs the mod.
