@@ -1,4 +1,4 @@
-> **Disclaimer:** this mod was written by AI. All creative, UI and functionality decisions were made by me, Jaidendude.
+> **Disclaimer:** this mod was written by AI. All creative, UI and functionality decisions were made by me.
 
 # Inventory Plus
 
@@ -33,10 +33,6 @@ Private folder names and pictures are pixelated. The mod doesn't do that.
 **Tiles or a list,** in five sizes.
 
 ![Switching between tiles and list and changing the size](docs/tiles-and-list.gif)
-
-**Make folders.**
-
-![A new folder is named and made](docs/new-folder.gif)
 
 **Sync tab.** The failed uploads in this picture were made on purpose for a test.
 
@@ -163,7 +159,7 @@ You need Resonite with [ResoniteModLoader](https://github.com/resonite-modding-g
 
 Most of these are buttons on the screen or are behind the cogwheel. The rest are in your mod settings screen, if you have one, or in `rml_config\InventoryPlus.json` (edit it only while Resonite is closed).
 
-| Setting | What it does | At first |
+| Setting | What it does | Default |
 |---|---|---|
 | ListView | List instead of picture tiles | Off |
 | SortBy | Order of the items | Oldest first |
