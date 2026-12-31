@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <NoWarn>CS0649;CS8632</NoWarn>
+    <OutputType>Exe</OutputType>
+    <Nullable>annotations</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemDefinitionGroup><Reference><Private>false</Private></Reference></ItemDefinitionGroup>
+  <ItemGroup>
+    <Reference Include="FrooxEngine.Store" HintPath="$(ResonitePath)FrooxEngine.Store.dll" />
+    <Reference Include="Elements.Assets" HintPath="$(ResonitePath)Elements.Assets.dll" />
+    <Compile Include="..\src\Logic.cs" />
+    <Compile Include="..\src\FolderMove.cs" />
+    <Compile Include="..\src\Wishes.cs" />
+    <Compile Include="..\src\OrderBook.cs" />
+    <Compile Include="..\src\SyncLogic.cs" />
+    <Reference Include="FrooxEngine" HintPath="$(ResonitePath)FrooxEngine.dll" />
+    <Reference Include="Elements.Core" HintPath="$(ResonitePath)Elements.Core.dll" />
+    <Reference Include="Elements.Data" HintPath="$(ResonitePath)Elements.Data.dll" />
+    <Reference Include="SkyFrost.Base" HintPath="$(ResonitePath)SkyFrost.Base.dll" />
+    <Reference Include="SkyFrost.Base.Models" HintPath="$(ResonitePath)SkyFrost.Base.Models.dll" />
+    <Reference Include="0Harmony" HintPath="$(ResonitePath)rml_libs\0Harmony.dll" />
+  </ItemGroup>
+</Project>
